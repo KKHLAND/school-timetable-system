@@ -17,7 +17,7 @@ interface Props {
 type ConstraintTab = 'simultaneous' | 'forbidden' | 'rooms' | 'consecutive';
 
 export const ConstraintsView: React.FC<Props> = ({ project, onChange }) => {
-  const [tab, setTab] = useState<ConstraintTab>('simultaneous');
+  const [tab, setTab] = useState<ConstraintTab>('forbidden');
   const [selectedTeacherId, setSelectedTeacherId] = useState<string>(
     project.teachers[0]?.id || ''
   );

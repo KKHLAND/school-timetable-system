@@ -33,9 +33,11 @@ import { TimetableEditorView } from './components/TimetableEditorView';
 import { MasterViews } from './components/MasterViews';
 import { AnalysisView } from './components/AnalysisView';
 import { CreditSystemAIPanel } from './components/CreditSystemAIPanel';
+import { SimultaneousWorkspace } from './components/SimultaneousWorkspace';
+import { CoTeachingWorkspace } from './components/CoTeachingWorkspace';
 import { CloudSyncModal } from './components/CloudSyncModal';
 
-type MainTab = 'editor' | 'ai' | 'basic' | 'constraints' | 'master' | 'analysis';
+type MainTab = 'basic' | 'simultaneous' | 'coteach' | 'constraints' | 'analysis' | 'editor' | 'master' | 'ai';
 
 export default function App() {
   const [project, setProject] = useState<TimetableProject>(() => {
@@ -169,16 +171,28 @@ export default function App() {
 
   const navItems: { id: MainTab; label: string; icon: React.ReactNode; badge?: string }[] = [
     { id: 'basic', label: '① 기초자료 · 시수표', icon: <Database className="w-4 h-4" /> },
-    { id: 'constraints', label: '② 특별작업 (동시·금지·특별실)', icon: <Sliders className="w-4 h-4" /> },
+    {
+      id: 'simultaneous',
+      label: '② 동시수업 배정',
+      icon: <Sparkles className="w-4 h-4 text-rose-300" />,
+      badge: project.simultaneousGroups.length > 0 ? `${project.simultaneousGroups.length}` : undefined,
+    },
+    {
+      id: 'coteach',
+      label: '③ 복수수업 · 일괄배정',
+      icon: <Sliders className="w-4 h-4 text-emerald-300" />,
+      badge: (project.coTeachingPairs?.length || 0) > 0 ? `${project.coTeachingPairs?.length}` : undefined,
+    },
+    { id: 'constraints', label: '④ 금지 · 특별실 · 연강', icon: <Sliders className="w-4 h-4" /> },
     {
       id: 'analysis',
-      label: '③ 배정검색 및 조정',
+      label: '⑤ 배정검색 및 조정',
       icon: <Activity className="w-4 h-4" />,
       badge: stats.errorCount > 0 ? `${stats.errorCount}` : undefined,
     },
-    { id: 'editor', label: '④ 배정교시 이동하기', icon: <CalendarClock className="w-4 h-4" /> },
-    { id: 'master', label: '⑤ 전체 · 주간 · 타임 열람', icon: <Grid3X3 className="w-4 h-4" /> },
-    { id: 'ai', label: '✨ AI 고교학점제 도우미', icon: <Sparkles className="w-4 h-4 text-amber-300" /> },
+    { id: 'editor', label: '⑥ 배정교시 이동하기', icon: <CalendarClock className="w-4 h-4" /> },
+    { id: 'master', label: '⑦ 전체 · 주간 열람', icon: <Grid3X3 className="w-4 h-4" /> },
+    { id: 'ai', label: '✨ AI 학점제 도우미', icon: <Sparkles className="w-4 h-4 text-amber-300" /> },
   ];
 
   return (
@@ -392,6 +406,12 @@ export default function App() {
         )}
         {activeTab === 'basic' && (
           <BasicDataView project={project} onChange={(p) => handleProjectChange(p, true)} />
+        )}
+        {activeTab === 'simultaneous' && (
+          <SimultaneousWorkspace project={project} onChange={handleProjectChange} />
+        )}
+        {activeTab === 'coteach' && (
+          <CoTeachingWorkspace project={project} onChange={handleProjectChange} />
         )}
         {activeTab === 'constraints' && (
           <ConstraintsView project={project} onChange={(p) => handleProjectChange(p, true)} />

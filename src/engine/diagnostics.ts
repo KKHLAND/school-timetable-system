@@ -135,9 +135,24 @@ export function analyzeTimetable(project: TimetableProject): {
     }
   });
 
-  // 2. Class conflicts
+  // 2. Class conflicts (ignore intentional CoTeachingPair same-subject 2-teacher cells!)
+  const coTeachKeys = new Set<string>();
+  (project.coTeachingPairs || []).forEach((cp) => {
+    coTeachKeys.add(`${cp.classId}|${cp.subjectId}|${cp.primaryTeacherId}|${cp.secondaryTeacherId}`);
+    coTeachKeys.add(`${cp.classId}|${cp.subjectId}|${cp.secondaryTeacherId}|${cp.primaryTeacherId}`);
+  });
+
   byClassSlot.forEach((cells) => {
     if (cells.length > 1) {
+      if (
+        cells.length === 2 &&
+        cells[0].subjectId === cells[1].subjectId &&
+        coTeachKeys.has(
+          `${cells[0].classId}|${cells[0].subjectId}|${cells[0].teacherId}|${cells[1].teacherId}`
+        )
+      ) {
+        return; // valid 복수교사 공동수업
+      }
       const cls = classMap.get(cells[0].classId);
       const subjs = cells.map((c) => subjectMap.get(c.subjectId)?.shortName || '').join(', ');
       issues.push({

@@ -52,7 +52,20 @@ export interface SimultaneousGroup {
   name: string;
   grade: number;
   hours: number;
+  consecutive?: 1 | 2 | 3; // 동시수업 연속시수 (연속안함=1, 2시간=2, 3시간=3)
   assignmentIds: string[];
+}
+
+export interface CoTeachingPair {
+  id: string;
+  name: string;
+  grade: number;
+  classId: string;
+  subjectId: string;
+  primaryAssignmentId: string;
+  primaryTeacherId: string;
+  secondaryTeacherId: string; // 복수교사 (동일 학급·교시 2인 공동수업)
+  hours: number;
 }
 
 export interface SpecialRoom {
@@ -79,6 +92,7 @@ export interface TimetableProject {
   subjects: Subject[];
   assignments: TeachingAssignment[];
   simultaneousGroups: SimultaneousGroup[];
+  coTeachingPairs?: CoTeachingPair[];
   specialRooms: SpecialRoom[];
   schedule: ScheduleCell[];
   updatedAt: string;
