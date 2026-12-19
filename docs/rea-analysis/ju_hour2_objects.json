@@ -1,0 +1,2467 @@
+[
+  {
+    "index": 0,
+    "name": "시간표작성",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 161,
+    "methods": [
+      "처음_시작하기",
+      "시작_환경설정하기",
+      "학급시간표삭제",
+      "교사시간표삭제",
+      "메인시간표_화면_출력하기",
+      "예제시간표_가져오기",
+      "이용안내",
+      "수동배정할_수_있는가",
+      "배정하기_K",
+      "기본절차_열람하기",
+      "등록자로_로그인하기",
+      "로그아웃",
+      "ListView1_Click",
+      "배경색_범례표시",
+      "교사시간표출력하기",
+      "MsFlexGridEdit",
+      "EditKeyCode"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 1,
+    "name": "frmAbout",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 8,
+    "methods": [
+      "StartSysInfo",
+      "GetKeyValue"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 2,
+    "name": "시간표M",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 34,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 3,
+    "name": "집합도구",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 23,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 4,
+    "name": "시간표배정초기화",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 7,
+    "methods": [
+      "시간표초기화_선택"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 5,
+    "name": "시간표도구",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 50,
+    "methods": [
+      "Q교사시간표_출력하기",
+      "미배정목록_열람",
+      "교사목록_열람",
+      "학급목록_출력하기",
+      "교사배정이동하기",
+      "이동설정하기",
+      "수동배정할_수_있는가",
+      "배정하기_K",
+      "선택교시_이동실행_취소하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 6,
+    "name": "연속수업",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 11,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 7,
+    "name": "user01",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 18,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 8,
+    "name": "임시금지교사",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 23,
+    "methods": [
+      "임시금지_해제하기",
+      "교사시간표구성",
+      "교사명읽기",
+      "임시금지있는가",
+      "ListView1_Click"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 9,
+    "name": "최적화하기",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 14,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 10,
+    "name": "시간표암호모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 7,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 11,
+    "name": "불러오기_백업",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 15,
+    "methods": [
+      "파일목록_읽어오기",
+      "다국어_메뉴표시"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 12,
+    "name": "새시간표작성",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 11,
+    "methods": [
+      "파일목록_읽어오기",
+      "다국어_메뉴표시"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 13,
+    "name": "요일별학년등록부",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 23,
+    "methods": [
+      "요일별_배정시수_표시하기",
+      "교사명읽기",
+      "교사선택하기",
+      "교사시간표구성",
+      "교사시간표출력"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 14,
+    "name": "컴시간_메세지",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 5,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 15,
+    "name": "다른요일로_이동2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 9,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 16,
+    "name": "요일간이동선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 7,
+    "methods": [
+      "표시하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 17,
+    "name": "배열복사",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 13,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 18,
+    "name": "보충모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 22,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 19,
+    "name": "시간표도구들",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 22,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 20,
+    "name": "동시_학급시간표",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 8,
+    "methods": [
+      "시간표출력",
+      "교사시간표출력",
+      "교사배정이동하기",
+      "이동설정하기",
+      "Q선택_학급정보"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 21,
+    "name": "동시수업2",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 26,
+    "methods": [
+      "화면구성하기",
+      "동시수업_등록부_출력",
+      "현재이후_삭제하기",
+      "Q화면_원래위치로"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 22,
+    "name": "연속등록부",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 41,
+    "methods": [
+      "연속수업_등록자료_확인하기",
+      "교사_읽어오기_중복조사"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 23,
+    "name": "연속수업현황2",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 53,
+    "methods": [
+      "연속수업_교사배정이동하기",
+      "이동설정하기",
+      "교사배정이동하기",
+      "연속수업_오후배정하기",
+      "연속수업_이동할_오후교시",
+      "연속수업_초기화",
+      "연속수업_이동금지_초기화",
+      "전부_연속수업이_맞는가",
+      "연속수업해결하기C_Click",
+      "ListView2_Click",
+      "교사별시수표출력",
+      "시수표구성"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 24,
+    "name": "동시수업",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 19,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 25,
+    "name": "특별실배정",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 8,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 26,
+    "name": "수동으로_이동모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 3,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 27,
+    "name": "z_중복배정",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 45,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 28,
+    "name": "시수표관리",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 112,
+    "methods": [
+      "호출화면_설정",
+      "교사시간표출력",
+      "배정시수_합계_표시하기",
+      "작업_배정금지_해제하기",
+      "지정요일_초기화하고_재배정하기",
+      "자동배정_순서구하기",
+      "AI동시_진행표시",
+      "교사시간표열람_실행중인가",
+      "FG1_교사코드_구하기",
+      "시수표_구성",
+      "시수표_출력하기",
+      "교사시수_표시하기",
+      "교사시수_표시하기2",
+      "요일별_시수합계_출력하기",
+      "요일별_동일과목_표시하기",
+      "같은과목_다른교사_표시하기",
+      "같은과목_같은교사_표시하기",
+      "다른과목_같은교사_표시하기",
+      "같은요일_n개학년_표시하기",
+      "배정_5시간이상상태_표시하기",
+      "최적화상태_표시하기",
+      "연속3시간수업_표시하기",
+      "점심시간_연속_표시하기",
+      "배정금지_속성일_표시하기",
+      "조건_출력하기",
+      "조건_문제교사수_구하기",
+      "Q5시간배정_교사수",
+      "Q최적문제수",
+      "Q요일별시수_최적화인가_출력",
+      "이동조건_표시하기",
+      "다국어_메뉴표시",
+      "정밀검색_교사수표시값",
+      "정밀검색_결과갱신"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 29,
+    "name": "정밀_배정검색",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 31,
+    "methods": [
+      "AI5_진행표시",
+      "AI5_시간연장"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 30,
+    "name": "요일이동",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 1,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 31,
+    "name": "시간표만들기M",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 29,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 32,
+    "name": "복수교사현황",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 25,
+    "methods": [
+      "복수교사_오류수정하여라",
+      "복수교사_오류수정하여라2",
+      "복수교사_배정_일치시켜라",
+      "복수교사_배정이_맞는가",
+      "교사시간표출력",
+      "교사배정이동하기",
+      "복수교사_에러메세지_제거",
+      "이동설정하기",
+      "다국어_메뉴표시"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 33,
+    "name": "시수몰아주기M",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 6,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 34,
+    "name": "a자동배정_구간준수",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 5,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 35,
+    "name": "연속3시간_S",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 20,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 36,
+    "name": "점심시간_S",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 1,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 37,
+    "name": "z_학급균형_S",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 14,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 38,
+    "name": "회원정보",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 13,
+    "methods": [
+      "기본사항_저장하기",
+      "회원정보_읽어오기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 39,
+    "name": "이용안내",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 3,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 40,
+    "name": "특별실이동",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 10,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 41,
+    "name": "이동해도될까43M",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 52,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 42,
+    "name": "시간표변경확인",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 18,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 43,
+    "name": "z_동시수업",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 86,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 44,
+    "name": "불러오기_M",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 25,
+    "methods": [
+      "중복파일_제목인가",
+      "Q시간표변경여부",
+      "파일목록_읽어오기",
+      "다국어_메뉴표시"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 45,
+    "name": "시간표저장",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 16,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 46,
+    "name": "불러오기_시수표",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 8,
+    "methods": [
+      "파일목록_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 47,
+    "name": "z_요일별동일과목",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 32,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 48,
+    "name": "일과시간입력",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 22,
+    "methods": [
+      "초기화면_구성",
+      "크기계산",
+      "MsFlexGridEdit",
+      "EditKeyCode",
+      "저장하기",
+      "읽어오기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 49,
+    "name": "배정시수입력",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 3,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 50,
+    "name": "배정문제점_열람",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 5,
+    "methods": [
+      "동시수업_배정문제점_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 51,
+    "name": "이동문제점_열람",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 23,
+    "methods": [
+      "Q문제점_출력하기",
+      "변경후요일_구하기",
+      "표시하기_삭제시",
+      "표시하기",
+      "이동시_문제있는가",
+      "이동시_속성상태_구하기",
+      "Q변동내역_출력하기",
+      "변동내역_이동현황표시하기",
+      "변동내역_주간시간표화면구성"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 52,
+    "name": "기본사항등록",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 21,
+    "methods": [
+      "초기값_설정하기",
+      "기본사항등록읽기",
+      "기본사항등록_저장하기",
+      "토요일_수업없음_설정하기",
+      "입력자료_체크하기2",
+      "입력자료_체크하기",
+      "교사시수표_초기화하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 53,
+    "name": "기초자료M",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 22,
+    "methods": [
+      "토요일_수업없음_설정하기",
+      "시간표파일_전부삭제하기",
+      "예제시간표_시간표작성하기",
+      "한글파일_설정하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 54,
+    "name": "제외학급",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 9,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 55,
+    "name": "시간표M2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 60,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 56,
+    "name": "성명등록부",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 32,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 57,
+    "name": "학급등록부",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 20,
+    "methods": [
+      "담임_선택하기",
+      "담임중복조사",
+      "EditKeyCode"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 58,
+    "name": "인쇄엑셀M",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 11,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 59,
+    "name": "시간표인쇄2",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 17,
+    "methods": [
+      "Q시작하기",
+      "엑셀_인쇄"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 60,
+    "name": "담당반바꾸기",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 19,
+    "methods": [
+      "Q담당학급_과목선택",
+      "Q담당학급_변경하기",
+      "Q동시수업_담당학급_등록변경",
+      "Q동일_동시수업인가",
+      "Q삭제교시에_배정하기",
+      "시수표_읽어오기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 61,
+    "name": "학급시수표",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 6,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 62,
+    "name": "과목순서선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 8,
+    "methods": [
+      "교사명_읽기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 63,
+    "name": "교사선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 10,
+    "methods": [
+      "Q교사명_읽기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 64,
+    "name": "교사순서",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 16,
+    "methods": [
+      "교사명읽기",
+      "정렬하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 65,
+    "name": "회원기간",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 12,
+    "methods": [
+      "기본사항_저장하기",
+      "학급정보_저장하기",
+      "회원정보_읽어오기",
+      "안내_메세지"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 66,
+    "name": "연속3시간_S2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 14,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 67,
+    "name": "엑셀인쇄",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 15,
+    "methods": [
+      "Q시작하기",
+      "인쇄옵션_저장하기",
+      "인쇄옵션_읽어오기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 68,
+    "name": "엑셀모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 9,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 69,
+    "name": "NEIS출력",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 13,
+    "methods": [
+      "NEIS_일괄파일만들기",
+      "파일저장_유니코드",
+      "Q파일저장_UTF8",
+      "나이스시간표_한셀인쇄K"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 70,
+    "name": "특별실_2008",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 11,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 71,
+    "name": "교사추가삭제",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 8,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 72,
+    "name": "zipModule",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 18,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 73,
+    "name": "파일압축",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 8,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 74,
+    "name": "cSendKeys",
+    "kind": "Class",
+    "type": "0x118003",
+    "method_count": 12,
+    "methods": [
+      "SendKeys",
+      "KeyPress",
+      "KeyDown",
+      "KeyUp",
+      "KeyCode"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 75,
+    "name": "A화면구성",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 11,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 76,
+    "name": "a시간표도구들",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 13,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 77,
+    "name": "동특시간표열람",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 23,
+    "methods": [
+      "특별실시간표_출력하기",
+      "학급시간표구성",
+      "수업없는_교시_표시하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 78,
+    "name": "엑셀시수표3",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 20,
+    "methods": [
+      "Q엑셀_CVS_서버변환",
+      "파일_복사하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 79,
+    "name": "요일별시수2",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 32,
+    "methods": [
+      "요일별시수_백업하기",
+      "요일별시수_변경있는가",
+      "수업없음_설정하기",
+      "요일별시수_초기화",
+      "요일별시수_초기화해야_하는가",
+      "요일전체_설정하기",
+      "교시전체_설정하기",
+      "HRCA_시간표_설정하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 80,
+    "name": "인터넷모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 13,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 81,
+    "name": "winVersion",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 4,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 82,
+    "name": "불러오기_미인증",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 5,
+    "methods": [
+      "로그인작업_처리하기",
+      "서버에서_파일가져오기2"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 83,
+    "name": "base64모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 18,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 84,
+    "name": "회원등록",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 20,
+    "methods": [
+      "Q입력자료_확인하기",
+      "Q문자메세지_요청",
+      "아이디_영문자로_되어있는가"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 85,
+    "name": "기록모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 4,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 86,
+    "name": "OnTop",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 2,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 87,
+    "name": "기록열기_최적",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 12,
+    "methods": [
+      "파일목록_읽어오기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 88,
+    "name": "시간표인쇄",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 14,
+    "methods": [
+      "작업모드인가",
+      "작업모드인가2"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 89,
+    "name": "조정2015모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 4,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 90,
+    "name": "활용팁",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 22,
+    "methods": [
+      "등록부_읽어오기",
+      "활용팁_분류목록",
+      "Q분류명",
+      "Q프로그램코드"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 91,
+    "name": "도움말",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 16,
+    "methods": [
+      "Q출력하기",
+      "출력하기",
+      "출력하기2",
+      "첨부파일_목록읽기",
+      "Q임시파일명"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 92,
+    "name": "z_2개학년",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 9,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 93,
+    "name": "z_3개학년",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 10,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 94,
+    "name": "z_5시간배정",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 16,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 95,
+    "name": "z_시수최적화",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 11,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 96,
+    "name": "z_공통모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 89,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 97,
+    "name": "z_연속시간",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 8,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 98,
+    "name": "z_교과순배2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 21,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 99,
+    "name": "z_특별실2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 34,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 100,
+    "name": "z_연속수업",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 38,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 101,
+    "name": "폴더설정M",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 4,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 102,
+    "name": "요일별시수3",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 24,
+    "methods": [
+      "학년시수_계산하기",
+      "HRCA교시_구하기",
+      "Q요일_최대교시"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 103,
+    "name": "z_점심시간",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 9,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 104,
+    "name": "보안방화벽",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 8,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 105,
+    "name": "일과안내",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 1,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 106,
+    "name": "일괄선택3",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 4,
+    "methods": [
+      "Q일괄배정교사_선택화면"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 107,
+    "name": "z_모의실행",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 97,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 108,
+    "name": "시수표등록부2",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 54,
+    "methods": [
+      "Q처음_자료출력하기",
+      "Q교사명_읽기",
+      "시수표현황_출력하기",
+      "EditKeyCode",
+      "Q엑셀자료_전송용자료"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 109,
+    "name": "스택일반_배정",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 42,
+    "methods": [
+      "Q자동배정_시작하기",
+      "Q스택일반_시작하기",
+      "Q학급빈교시_찾기",
+      "Q배정정보",
+      "Q미배정_일반과목_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 110,
+    "name": "인증안내",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 3,
+    "methods": [
+      "Q인증안내_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 111,
+    "name": "과목등록부",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 40,
+    "methods": [
+      "마지막_위치구하기",
+      "과목삽입에_따른_자료변경",
+      "과목삭제에_따른_자료변경",
+      "과목삭제에_따른_시수표변경교사_구하기",
+      "EditKeyCode",
+      "변경이_있는가",
+      "Q끝번호",
+      "Q미입력_확인하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 112,
+    "name": "일괄동시",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 11,
+    "methods": [
+      "Q동시수업변환_시작하기",
+      "Q시간표_출력하기",
+      "Q일괄배정있는가",
+      "시간표F_Click"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 113,
+    "name": "동시해결도구",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 31,
+    "methods": [
+      "Q동시정보_출력하기",
+      "Q동시_2개학년_문제점_출력하기",
+      "Q동시_동일학년_문제점_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 114,
+    "name": "일괄선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 42,
+    "methods": [
+      "과목_출력하기",
+      "Q기배정_출력하기",
+      "Q자료_중복입력인가"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 115,
+    "name": "일괄선택2",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 3,
+    "methods": [
+      "Q일괄배정교사_선택화면"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 116,
+    "name": "동시특별실등록",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 63,
+    "methods": [
+      "Q특별실명_읽기",
+      "시수표_읽기",
+      "자료입력_확인하기",
+      "Q동시수업_짝_입력확인하기",
+      "Q특별실_배정시수합",
+      "특별실_배정시수합_확인하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 117,
+    "name": "z_동시특별실",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 9,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 118,
+    "name": "선배정교사",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 51,
+    "methods": [
+      "배정금지해제하기",
+      "요일전체_배정금지_설정하기",
+      "교시전체_배정금지_설정하기",
+      "이동설정하기",
+      "교사배정이동하기",
+      "우선배정_해제하기",
+      "교사명읽기",
+      "이동금지있는가",
+      "ListView1_Click",
+      "학급시간표구성",
+      "학급시간표출력",
+      "교사별시수표출력",
+      "시수표구성"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 119,
+    "name": "과목선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 12,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 120,
+    "name": "교과교실_등록",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 8,
+    "methods": [
+      "Q자료출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 121,
+    "name": "교과교실모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 7,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 122,
+    "name": "z_동시수업2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 50,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 123,
+    "name": "z_일치성검사",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 13,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 124,
+    "name": "글자크기화면",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 2,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 125,
+    "name": "z_공동모듈2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 56,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 126,
+    "name": "z_자동배정",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 23,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 127,
+    "name": "기록열기",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 9,
+    "methods": [
+      "파일목록_읽어오기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 128,
+    "name": "서버주간파일",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 12,
+    "methods": [
+      "등록부_읽어오기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 129,
+    "name": "일괄선택4",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 12,
+    "methods": [
+      "Q일괄배정_복사하기",
+      "Q일괄배정_이동하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 130,
+    "name": "레지스트리",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 11,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 131,
+    "name": "특별학급선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 21,
+    "methods": [
+      "Q처음_시작하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 132,
+    "name": "고교학점제",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 32,
+    "methods": [
+      "Q학급시간표_출력하기",
+      "Q시수표_출력하기",
+      "Q학점제_가져오기",
+      "Q자료_중복입력인가",
+      "Q과목등록부_빈과목_정리하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 133,
+    "name": "타임시간표",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 18,
+    "methods": [
+      "Q타임시간표_열람하기",
+      "학년C_Click",
+      "Q타임시간표_만들기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 134,
+    "name": "불러오기",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 18,
+    "methods": [
+      "서버에서_파일가져오기2",
+      "Q시간표파일_읽어오기",
+      "파일목록_출력하기",
+      "Q저장일"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 135,
+    "name": "도움말모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 17,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 136,
+    "name": "한글HML",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 37,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 137,
+    "name": "런타임오류",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 9,
+    "methods": [
+      "Q시작하기",
+      "Q모듈_오류검사",
+      "Q모듈_재설정하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 138,
+    "name": "동시선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 20,
+    "methods": [
+      "Q동시_시작하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 139,
+    "name": "z_동시특별실2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 47,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 140,
+    "name": "z_동시특별실3",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 67,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 141,
+    "name": "한셀모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 17,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 142,
+    "name": "담임선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 9,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 143,
+    "name": "학급시간표열람",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 20,
+    "methods": [
+      "학급시간표구성",
+      "학급시간표출력"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 144,
+    "name": "선택교사시간표",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 16,
+    "methods": [
+      "시간표_표시하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 145,
+    "name": "z_동시수업N",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 91,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 146,
+    "name": "동시입력",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 44,
+    "methods": [
+      "과목_출력하기",
+      "Q기배정_출력하기",
+      "동시수업_등록하기",
+      "Q동시수업_시수초과",
+      "Q동시수업_중복인가",
+      "Q자료_중복입력인가",
+      "Q동시버퍼_생성하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 147,
+    "name": "동시수업현황2",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 47,
+    "methods": [
+      "전부_동시수업이_맞는가",
+      "동시수업_시간표출력하기",
+      "교사시간표출력",
+      "학년과목으로_교사구하기",
+      "교사배정이동하기",
+      "이동설정하기",
+      "ListView2_Click",
+      "다국어_메뉴표시"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 148,
+    "name": "z_동시특별실N",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 28,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 149,
+    "name": "분석시간표",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 43,
+    "methods": [
+      "Q분석시간표_중복상태_출력",
+      "Q분석시간표_출력하기",
+      "전부_동시수업이_맞는가",
+      "ListView2_Click"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 150,
+    "name": "z_이동해도될까",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 41,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 151,
+    "name": "z_자동배정N",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 3,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 152,
+    "name": "동시_미배정시수",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 9,
+    "methods": [
+      "Q동시_미배정시수_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 153,
+    "name": "동시학급변경",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 16,
+    "methods": [
+      "동시수업_등록부_출력",
+      "화면구성하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 154,
+    "name": "z_시간표",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 31,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 155,
+    "name": "동시_미포함",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 5,
+    "methods": [
+      "Q동시_미배정시수_출력하기",
+      "Q동시_미포함_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 156,
+    "name": "z_시간표2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 8,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 157,
+    "name": "배정가능교사",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 13,
+    "methods": [
+      "Q시작하기",
+      "교사시간표출력",
+      "교사별시수표출력",
+      "시수표구성"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 158,
+    "name": "특별작업도구",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 35,
+    "methods": [
+      "Q요일간_화면구성",
+      "교사별시수표출력",
+      "시수표구성"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 159,
+    "name": "교사시간표열람",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 99,
+    "methods": [
+      "교사시간표출력",
+      "교사배정이동하기",
+      "이동설정하기",
+      "배정하기_K",
+      "학급시간표출력_상태_만들기",
+      "선택교시_이동할_수_있는가",
+      "미배정_시수표와_일치하기",
+      "배경색_범례표시",
+      "선택교시_이동실행_취소하기",
+      "교사별시수표출력",
+      "시수표구성",
+      "교사목록_열람",
+      "배정상황_표시하기",
+      "학급시간표출력",
+      "교사시간표구성2",
+      "교사시간표출력2",
+      "미배정목록_열람",
+      "다국어_메뉴표시"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 160,
+    "name": "z_공통모듈3",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 36,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 161,
+    "name": "frmLogin",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 18,
+    "methods": [
+      "로그인작업_처리하기",
+      "시간표_업그레이드",
+      "Q사용자기록_전송하기",
+      "아이콘이름_변경하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 162,
+    "name": "동시등록부",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 57,
+    "methods": [
+      "동시수업_등록부_출력",
+      "화면구성하기",
+      "Q동시등록부_재편성하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 163,
+    "name": "대체교사선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 16,
+    "methods": [
+      "Q교사과목_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 164,
+    "name": "y_시간표",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 27,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 165,
+    "name": "y_시간표2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 0,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 166,
+    "name": "y_공통모듈",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 21,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 167,
+    "name": "z_5시간배정2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 8,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 168,
+    "name": "요일별시수",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 34,
+    "methods": [
+      "HRCA_시간표_설정하기",
+      "학년시수_계산하기",
+      "요일별시수_초기화",
+      "요일별시수_초기화해야_하는가",
+      "HRCA교시_구하기",
+      "Q요일_최대교시",
+      "학급_시수구하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 169,
+    "name": "분석도구_공개",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 89,
+    "methods": [
+      "Q새로고침",
+      "Q시간표_전체_출력하기",
+      "Q색칠",
+      "Q미배정_일반과목_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 170,
+    "name": "x_시간표",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 13,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 171,
+    "name": "동시수업현황N",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 53,
+    "methods": [
+      "Q동시수업_출력하여라",
+      "Q동시시간표_출력하기",
+      "전부_동시수업이_맞는가",
+      "AI동시_진행표시",
+      "ListView2_Click"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 172,
+    "name": "동시수업현황",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 48,
+    "methods": [
+      "전부_동시수업이_맞는가",
+      "동시수업_시간표출력하기",
+      "교사시간표출력",
+      "학년과목으로_교사구하기",
+      "교사배정이동하기",
+      "이동설정하기",
+      "ListView2_Click",
+      "다국어_메뉴표시"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 173,
+    "name": "동시특별실현황",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 77,
+    "methods": [
+      "AI5_진행표시",
+      "AI5_시간연장",
+      "시간표창_닫힘",
+      "특별실교사_미배정시수_구하기",
+      "교사배정이동하기",
+      "이동설정하기",
+      "배정하기_K",
+      "특별실_배정시_연속확인하기",
+      "Q특별실_삭제방식_이동하기",
+      "Q특별실_삭제방식_이동하기2",
+      "교사출력순서",
+      "ListView2_Click",
+      "특별실_배정색_출력2",
+      "교사시간표출력",
+      "수업없는_교시_표시하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 174,
+    "name": "연속수업현황",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 58,
+    "methods": [
+      "보조창_닫힘",
+      "연속수업_교사배정이동하기",
+      "이동설정하기",
+      "교사배정이동하기",
+      "연속수업_오후배정하기",
+      "연속수업_이동할_오후교시",
+      "연속수업_초기화",
+      "연속수업_이동금지_초기화",
+      "전부_연속수업이_맞는가",
+      "연속수업해결하기C_Click",
+      "ListView2_Click",
+      "교사별시수표출력",
+      "시수표구성"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 175,
+    "name": "z_자동배정2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 23,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 176,
+    "name": "복수과목확인",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 7,
+    "methods": [
+      "복수과목_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 177,
+    "name": "분석도구_열람",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 15,
+    "methods": [
+      "Q스택일반_이동경로_출력하기",
+      "Q배정가능_교사_출력하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 178,
+    "name": "분석도구",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 108,
+    "methods": [
+      "Q시간표_전체_출력하기",
+      "Q색칠",
+      "Q미배정_일반과목_출력하기",
+      "aa"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 179,
+    "name": "미배정도구",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 23,
+    "methods": [
+      "화면구성하기",
+      "Q동시등록부_출력"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 180,
+    "name": "배정가능선택",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 12,
+    "methods": [
+      "Q시작하기",
+      "교사별시수표출력",
+      "시수표구성"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 181,
+    "name": "주간시간표",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 80,
+    "methods": [
+      "개인시간표_이동설정하기",
+      "이동설정하기",
+      "교사목록_열람",
+      "주간시간표_출력",
+      "시간표출력",
+      "시간표_속성표시",
+      "요일별구분_색칠하기",
+      "교사구분_색칠하기",
+      "학급시간표_초기화면",
+      "이동현황표시하기",
+      "교사배정이동하기",
+      "학급목록_출력하기",
+      "미배정목록_열람",
+      "Q시수속성",
+      "학급시간표구성",
+      "학급시간표출력",
+      "교사시간표구성",
+      "교사시간표출력"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 182,
+    "name": "일괄입력2",
+    "kind": "Form",
+    "type": "0x18083",
+    "method_count": 32,
+    "methods": [
+      "Q시간표_출력하기",
+      "과목_출력하기",
+      "Q타임시간표있는가",
+      "Q일괄배정있는가",
+      "Q화면_원래위치로",
+      "시간표F_Click",
+      "Q선택학년",
+      "Q교사_읽어오기",
+      "Q일괄배정_복사하기",
+      "Q일괄배정_이동하기"
+    ],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 183,
+    "name": "엑셀PHP",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 18,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 184,
+    "name": "엑셀PHP2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 17,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 185,
+    "name": "한셀모듈2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 25,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 186,
+    "name": "AI_5시간",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 48,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 187,
+    "name": "AI_중복배정",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 59,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 188,
+    "name": "AI_점심시간",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 40,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 189,
+    "name": "AI_미배정해결",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 28,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 190,
+    "name": "AI_동시수업",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 55,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 191,
+    "name": "AI_연속수업",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 13,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 192,
+    "name": "AI_특별실",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 10,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  },
+  {
+    "index": 193,
+    "name": "z_동시특별실N2",
+    "kind": "Module",
+    "type": "0x18001",
+    "method_count": 18,
+    "methods": [],
+    "control_count": 0,
+    "controls": []
+  }
+]
