@@ -13,10 +13,16 @@ import {
   FileSpreadsheet,
   FileArchive,
   Sparkles,
+  RotateCcw,
+  FileJson,
 } from 'lucide-react';
 import type { User } from 'firebase/auth';
 import type { TimetableProject, SnapshotRecord } from './types/timetable';
-import { createSample2026S2Project } from './data/loadSample';
+import {
+  createSample2026S2Project,
+  parseProjectJson,
+  downloadProjectJson,
+} from './data/loadSample';
 import { importTeacherHoursExcel, exportMasterAndWeeklyExcel, exportNeisCsvZip } from './parsers/excelIO';
 import { parseComciganHrFile } from './parsers/hrBinaryParser';
 import { analyzeTimetable } from './engine/diagnostics';
@@ -26,6 +32,7 @@ import {
   saveLocalProject,
   loadLocalSnapshots,
   saveLocalSnapshots,
+  clearLocalStorageData,
 } from './firebase/firebaseClient';
 import { BasicDataView } from './components/BasicDataView';
 import { ConstraintsView } from './components/ConstraintsView';
@@ -36,6 +43,7 @@ import { CreditSystemAIPanel } from './components/CreditSystemAIPanel';
 import { SimultaneousWorkspace } from './components/SimultaneousWorkspace';
 import { CoTeachingWorkspace } from './components/CoTeachingWorkspace';
 import { CloudSyncModal } from './components/CloudSyncModal';
+import { DataResetModal } from './components/DataResetModal';
 
 type MainTab = 'basic' | 'simultaneous' | 'coteach' | 'constraints' | 'analysis' | 'editor' | 'master' | 'ai';
 
@@ -50,6 +58,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState<MainTab>('editor');
   const [focusTarget, setFocusTarget] = useState<{ teacherId?: string; classId?: string }>({});
   const [cloudOpen, setCloudOpen] = useState(false);
+  const [resetModalOpen, setResetModalOpen] = useState(false);
   const [user, setUser] = useState<User | null>(null);
   const [toast, setToast] = useState<string>('');
   const [importMenuOpen, setImportMenuOpen] = useState(false);
@@ -120,7 +129,14 @@ export default function App() {
     try {
       const buf = await file.arrayBuffer();
       let imported: TimetableProject;
-      if (file.name.toLowerCase().endsWith('.hr')) {
+      const lowerName = file.name.toLowerCase();
+      if (lowerName.endsWith('.json')) {
+        const text = new TextDecoder('utf-8').decode(buf);
+        imported = parseProjectJson(text);
+        showToast(
+          `외부 JSON 불러오기 완료! (${imported.meta.schoolName} · 교사 ${imported.teachers.length}명 · 학급 ${imported.classes.length}개)`
+        );
+      } else if (lowerName.endsWith('.hr')) {
         imported = await parseComciganHrFile(buf, file.name);
         showToast(
           `컴시간 .hr 바이너리 불러오기 완료! (${imported.meta.schoolName} · ${imported.teachers.length}명 · ${imported.schedule.length}시수)`
@@ -252,10 +268,19 @@ export default function App() {
             <input
               ref={fileInputRef}
               type="file"
-              accept=".xlsx,.xls,.hr"
+              accept=".xlsx,.xls,.hr,.json"
               onChange={handleFileUpload}
               className="hidden"
             />
+
+            {/* Data Reset / External App Bridge Button */}
+            <button
+              onClick={() => setResetModalOpen(true)}
+              className="flex items-center gap-1.5 px-3 py-1.5 bg-rose-600/90 hover:bg-rose-500 text-xs font-bold rounded-lg border border-rose-500/60"
+              title="전체 데이터 초기화, 새로 시작 및 외부 데이터 수집 앱 JSON 연동"
+            >
+              <RotateCcw className="w-3.5 h-3.5" /> 데이터 초기화
+            </button>
 
             {/* Import Dropdown */}
             <div className="relative">
@@ -266,16 +291,32 @@ export default function App() {
                 <Upload className="w-3.5 h-3.5 text-sky-400" /> 불러오기 ▾
               </button>
               {importMenuOpen && (
-                <div className="absolute right-0 mt-1.5 w-72 bg-white text-slate-800 rounded-xl shadow-xl border border-slate-200 py-1.5 z-50 text-xs">
+                <div className="absolute right-0 mt-1.5 w-76 bg-white text-slate-800 rounded-xl shadow-xl border border-slate-200 py-1.5 z-50 text-xs">
                   <button
                     onClick={() => fileInputRef.current?.click()}
                     className="w-full px-3.5 py-2 text-left hover:bg-indigo-50 flex items-center gap-2 font-semibold"
                   >
                     <FileSpreadsheet className="w-4 h-4 text-emerald-600" />
                     <div>
-                      <div>교사별 시수표 (.xlsx) 또는 .hr 파일</div>
+                      <div>엑셀(.xlsx) · 컴시간(.hr) · JSON 파일</div>
                       <div className="text-[10px] text-slate-500 font-normal">
-                        컴시간 원본 .hr 바이너리 직접 해석 지원
+                        시수표 엑셀, 원본 .hr 바이너리, 외부앱 JSON 지원
+                      </div>
+                    </div>
+                  </button>
+                  <button
+                    onClick={() => {
+                      downloadProjectJson(project);
+                      setImportMenuOpen(false);
+                      showToast('현재 시간표 데이터 JSON 내보내기 완료!');
+                    }}
+                    className="w-full px-3.5 py-2 text-left hover:bg-indigo-50 flex items-center gap-2 font-semibold"
+                  >
+                    <FileJson className="w-4 h-4 text-indigo-600" />
+                    <div>
+                      <div>현재 데이터 JSON 내보내기</div>
+                      <div className="text-[10px] text-slate-500 font-normal">
+                        외부 데이터 수집 앱 연동용 표준 JSON 저장
                       </div>
                     </div>
                   </button>
@@ -438,6 +479,41 @@ export default function App() {
           />
         )}
       </main>
+
+      {/* Data Reset & External App JSON Modal */}
+      <DataResetModal
+        open={resetModalOpen}
+        onClose={() => setResetModalOpen(false)}
+        project={project}
+        onResetFullEmpty={(emptyProject, shouldClearSnaps) => {
+          clearLocalStorageData(shouldClearSnaps);
+          if (shouldClearSnaps) setSnapshots([]);
+          handleProjectChange(emptyProject, true);
+          setActiveTab('basic');
+          showToast(
+            `${emptyProject.meta.schoolName} ${emptyProject.meta.year}학년도 ${emptyProject.meta.semester}학기 빈 시간표로 초기화했습니다.`
+          );
+        }}
+        onClearScheduleOnly={() => {
+          handleProjectChange(
+            {
+              ...project,
+              schedule: [],
+              updatedAt: new Date().toISOString(),
+              version: project.version + 1,
+            },
+            true
+          );
+          showToast('배정된 시간표를 모두 비웠습니다 (기초자료·시수표·동시수업 유지).');
+        }}
+        onImportExternalJson={(imported) => {
+          handleProjectChange(imported, true);
+          setActiveTab('basic');
+          showToast(
+            `외부 앱 JSON 데이터 적용 완료! (${imported.meta.schoolName} · 교사 ${imported.teachers.length}명 · 시수 ${imported.assignments.length}건)`
+          );
+        }}
+      />
 
       {/* Cloud Sync & Snapshots Modal */}
       <CloudSyncModal

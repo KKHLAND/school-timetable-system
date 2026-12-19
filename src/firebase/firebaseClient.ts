@@ -106,6 +106,17 @@ export function loadLocalSnapshots(): SnapshotRecord[] {
   }
 }
 
+export function clearLocalStorageData(clearSnapshots = false): void {
+  try {
+    localStorage.removeItem(LOCAL_STORAGE_KEY);
+    if (clearSnapshots) {
+      localStorage.removeItem(LOCAL_SNAPSHOTS_KEY);
+    }
+  } catch {
+    // ignore
+  }
+}
+
 // Firebase Firestore isolated CRUD (never touches any other collection!)
 export async function saveProjectToFirebase(project: TimetableProject): Promise<{ ok: boolean; error?: string }> {
   try {
